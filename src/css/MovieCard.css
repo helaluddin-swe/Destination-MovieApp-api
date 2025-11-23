@@ -1,0 +1,13 @@
+.mainCard{
+border: 1px solid black;
+background-color: aqua;
+justify-content: center;
+align-items: center;
+text-align: center;
+    
+}
+img{
+    height: auto;
+    width: 300px;
+    object-fit: cover;
+}

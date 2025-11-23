@@ -1,0 +1,7 @@
+.MovieContainer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 18px;
+    justify-content: space-between;
+    align-items: center;
+}
